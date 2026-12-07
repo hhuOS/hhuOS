@@ -65,6 +65,7 @@ add_custom_command(OUTPUT "${HHUOS_ROOT_DIR}/hdd0.img"
 		COMMAND /bin/cp "$<TARGET_FILE:rogue3d>" "bin/rogue3d"
         COMMAND /bin/cp "$<TARGET_FILE:shutdown>" "bin/shutdown"
         COMMAND /bin/cp "$<TARGET_FILE:smbios>" "bin/smbios"
+		COMMAND /bin/cp "$<TARGET_FILE:terminal>" "bin/terminal"
 		COMMAND /bin/cp "$<TARGET_FILE:tinygl>" "bin/tinygl"
         COMMAND /bin/cp "$<TARGET_FILE:touch>" "bin/touch"
         COMMAND /bin/cp "$<TARGET_FILE:tree>" "bin/tree"
@@ -88,9 +89,9 @@ add_custom_command(OUTPUT "${HHUOS_ROOT_DIR}/hdd0.img"
 		COMMAND /bin/rm "${CMAKE_BINARY_DIR}/part.img" "${CMAKE_BINARY_DIR}/fill.img"
         COMMAND /bin/echo -e "'o\\nn\\np\\n1\\n2048\\n\\nt\\ne\\nw\\n'" | fdisk "${HHUOS_ROOT_DIR}/hdd0.img"
         DEPENDS asciimation-star-wars beep-files books-gutenberg classicube-resources doom-wad gameboy-roms megadrive-roms nes-roms quake-pak
-				shell asciimate battlespace beep bug cat classicube cp ctest date demo dino doom echo head hexdump ip kepler keyboard kill litenes ls membench mkdir mount nettest peanut-gb ping play portablegl ps pwd quake rm rmdir rogue3d shutdown smbios tinygl touch tree uecho unmount uptime view3d wintest)
+				shell asciimate battlespace beep bug cat classicube cp ctest date demo dino doom echo head hexdump ip kepler keyboard kill litenes ls membench mkdir mount nettest peanut-gb ping play portablegl ps pwd quake rm rmdir rogue3d shutdown smbios terminal tinygl touch tree uecho unmount uptime view3d wintest)
 
 add_custom_target(${PROJECT_NAME}
 		DEPENDS asciimation-star-wars beep-files books-gutenberg classicube-resources doom-wad gameboy-roms megadrive-roms nes-roms quake-pak
-				shell asciimate battlespace beep bug cat classicube clownmdemu cp ctest date demo dino doom echo head hexdump ip kepler keyboard kill litenes ls membench mkdir mount nettest peanut-gb ping play portablegl ps pwd quake rm rmdir rogue3d shutdown smbios tinygl touch tree uecho unmount uptime view3d wintest
+				shell asciimate battlespace beep bug cat classicube clownmdemu cp ctest date demo dino doom echo head hexdump ip kepler keyboard kill litenes ls membench mkdir mount nettest peanut-gb ping play portablegl ps pwd quake rm rmdir rogue3d shutdown smbios terminal tinygl touch tree uecho unmount uptime view3d wintest
 		"${HHUOS_ROOT_DIR}/hdd0.img")

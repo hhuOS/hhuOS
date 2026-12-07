@@ -160,11 +160,7 @@ endfunction(make_includable)
 
 # Add system image as target
 include_directories(${HHUOS_SRC_DIR} ${HHUOS_SRC_DIR}/lib ${HHUOS_SRC_DIR}/lib/libc)
-add_executable(system
-        ../src/filesystem/terminal/PseudoTerminalMasterNode.cpp
-        ../src/filesystem/terminal/PseudoTerminalMasterNode.h
-        ../src/lib/util/io/file/PseudoTerminal.cpp
-        ../src/lib/util/io/file/PseudoTerminal.h)
+add_executable(system)
 target_link_libraries(system device filesystem kernel lib.kernel.base lib.kernel.network lib.kernel.graphic lib.kernel.sound)
 
 # Add subdirectories
